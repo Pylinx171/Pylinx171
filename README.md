@@ -4,9 +4,6 @@
 
 **Backend & Automation Engineer** · Java / Spring Boot · n8n & API Integrations · Docker
 
-<a href="mailto:pylinx0322@gmail.com">
-  <img src="https://img.shields.io/badge/Email-pylinx0322%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
-</a>
 <a href="https://github.com/Pylinx171?tab=followers">
   <img src="https://img.shields.io/github/followers/Pylinx171?style=flat-square&logo=github" alt="Followers" />
 </a>
